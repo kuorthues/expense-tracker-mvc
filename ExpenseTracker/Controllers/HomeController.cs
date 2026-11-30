@@ -6,6 +6,14 @@ namespace ExpenseTracker.Controllers
 {
     public class HomeController : Controller
     {
+        private readonly ILogger<HomeController> _logger;
+        private readonly ExpensesDbContext _context;
+
+        public HomeController(ILogger<HomeController> logger, ExpensesDbContext context)
+        {
+            _logger = logger;
+            _context = context;
+        }
         public IActionResult Index()
         {
             return View();
@@ -18,7 +26,8 @@ namespace ExpenseTracker.Controllers
 
         public IActionResult Expenses()
         {
-            return View();
+            var allExpenses = _context.Expenses.ToList();
+            return View(allExpenses);
         }
 
         public IActionResult CreateEditExpense()
@@ -28,6 +37,10 @@ namespace ExpenseTracker.Controllers
 
         public IActionResult CreateEditExpenseForm(Expense model)
         {
+            _context.Expenses.Add(model);
+
+            _context.SaveChanges();
+
             return RedirectToAction("Expenses");
         }
 
