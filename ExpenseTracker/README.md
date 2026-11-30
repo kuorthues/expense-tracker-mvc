@@ -1,4 +1,4 @@
-\# Expense Tracker
+# Expense Tracker
 
 
 
@@ -6,61 +6,57 @@ A simple CRUD (Create, Read, Update, and Delete) expense tracking web applicatio
 
 
 
-\## Features
+## Features
 
 
 
-\- Create, view, edit, and delete expenses
+- Create, view, edit, and delete expenses
 
-\- Calculate total expenses
+- Calculate total expenses
 
-\- Store records using an in-memory database
-
-
-
-\## Technologies Used
+- Store records using an in-memory database
 
 
 
-\- C#
-
-\- ASP.NET Core MVC
-
-\- Entity Framework Core
-
-\- Razor Views
-
-\- Bootstrap
+## Technologies Used
 
 
 
-\## What I Learned
+- C#
+
+- ASP.NET Core MVC
+
+- Entity Framework Core
+
+- Razor Views
+
+- Bootstrap
 
 
 
-\- Model-View-Controller (MVC) architecture
-
-\- Dependency Injection
-
-\- Object-Relational Mapping (ORM)
-
-\- DbContext and DbSet
-
-\- CRUD operations
-
-\- Controller actions and IActionResult
+## What I Learned
 
 
 
-\## Future Improvements
+- Model-View-Controller (MVC) architecture
+
+- Dependency Injection
+
+- Object-Relational Mapping (ORM)
+
+- DbContext and DbSet
+
+- CRUD operations
+  
+- Controller actions 
 
 
 
-I plan to integrate a persistent database, add expense categories, and implement user authentication.
 
 
 
-\## Reference
+
+## Reference
 
 
 
@@ -68,5 +64,5 @@ I built this project by following the ASP.NET 8 MVC tutorial by tutorialsEU as p
 
 
 
-\[Tutorial: ASP.NET 8 MVC Tutorial for Beginners](https://youtu.be/xuFdrXqpPB0?si=pH8-S83voo-ZRvU0)
+[Tutorial: ASP.NET 8 MVC Tutorial for Beginners](https://youtu.be/xuFdrXqpPB0?si=pH8-S83voo-ZRvU0)
 
