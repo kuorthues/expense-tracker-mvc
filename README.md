@@ -60,7 +60,7 @@ A simple CRUD (Create, Read, Update, and Delete) expense tracking web applicatio
 
 
 
-I built this project by following the ASP.NET 8 MVC tutorial by tutorialsEU as part of my journey toward becoming a .NET backend developer.
+I built this project by following the ASP.NET 8 MVC tutorial by tutorialsEU as part of my learning in becoming a .NET backend developer.
 
 
 
