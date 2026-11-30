@@ -1,3 +1,5 @@
+using ExpenseTracker.Models;
+using Microsoft.EntityFrameworkCore;
 namespace ExpenseTracker
 {
     public class Program
@@ -8,6 +10,10 @@ namespace ExpenseTracker
 
             // Add services to the container.
             builder.Services.AddControllersWithViews();
+
+            builder.Services.AddDbContext<ExpensesDbContext>(options =>
+                options.UseInMemoryDatabase("ExpenseTrackerDb")
+            );
 
             var app = builder.Build();
 
